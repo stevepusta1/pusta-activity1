@@ -1,0 +1,105 @@
+:root {
+  --text: #111;
+  --muted: #666;
+  --line: #ddd;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+h1 { margin: 0 0 16px; }
+h2 { margin: 32px 0 12px; }
+a  { color: var(--text); }
+img { max-width: 100%; display: block; }
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.logo { font-weight: bold; text-decoration: none; }
+
+.nav-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a { color: var(--muted); text-decoration: none; }
+.nav-list a:hover { color: var(--text); text-decoration: underline; }
+
+.hero {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.profile { width: 200px; height: 200px; object-fit: cover; }
+
+.button, button {
+  display: inline-block;
+  padding: 8px 16px;
+  background: var(--text);
+  color: #fff;
+  border: 1px solid var(--text);
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover, button:hover { background: #fff; color: var(--text); }
+
+.cards, .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card { border: 1px solid var(--line); padding: 12px; }
+.card:hover { border-color: var(--text); }
+.card img { margin-bottom: 12px; }
+.card h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.card p { margin: 0; color: var(--muted); }
+
+figure { margin: 0; }
+figcaption { margin-top: 6px; color: var(--muted); }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid var(--line); }
+
+.contact-layout { display: flex; flex-wrap: wrap; gap: 40px; }
+
+form { flex: 2 1 320px; display: flex; flex-direction: column; gap: 8px; }
+label { font-weight: bold; margin-top: 8px; }
+input, select, textarea { padding: 8px; font-size: 1rem; border: 1px solid var(--line); }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--text); }
+form button { align-self: flex-start; margin-top: 12px; }
+
+.details { flex: 1 1 220px; }
+.details h2 { margin-top: 0; }
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 16px 20px;
+  text-align: center;
+  color: var(--muted);
+}
